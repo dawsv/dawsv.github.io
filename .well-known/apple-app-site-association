@@ -1,0 +1,14 @@
+{
+  "appclips": {
+    "apps": ["DF35733RZL.com.daws.ARImageTracker.Clip"]
+  },
+  "applinks": {
+    "apps": [],
+    "details": [
+      {
+        "appID": "DF35733RZL.com.daws.ARImageTracker.Clip",
+        "paths": ["*"]
+      }
+    ]
+  }
+}
